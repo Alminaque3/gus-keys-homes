@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Equal Housing Opportunity">
+  <rect width="64" height="64" rx="4" fill="#102a3a"/>
+  <path d="M8 30 L32 10 L56 30 V54 H8 Z" fill="none" stroke="#f4eee3" stroke-width="3.2" stroke-linejoin="miter"/>
+  <rect x="20" y="28" width="24" height="16" fill="none" stroke="#f4eee3" stroke-width="3"/>
+  <path d="M24 33 H40 M24 39 H40" stroke="#f4eee3" stroke-width="3" stroke-linecap="butt"/>
+</svg>
